@@ -1,18 +1,26 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
-      "package_name": "USER_PACKAGE_NAME",
-      "sha256_cert_fingerprints": ["USER_SHA256"]
+      "package_name": "com.storychatai.user",
+      "sha256_cert_fingerprints": [
+        "71:C4:C5:CF:18:29:6F:26:4A:42:69:3E:0F:F7:F2:3E:D6:0C:FC:CA:94:B2:E1:2F:07:48:1E:49:49:5E:5E:DE"
+      ]
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
-      "package_name": "ADMIN_PACKAGE_NAME",
-      "sha256_cert_fingerprints": ["ADMIN_SHA256"]
+      "package_name": "io.github.sujitjadhav1362_beep.twa",
+      "sha256_cert_fingerprints": [
+        "3D:F1:A0:FB:EE:B7:5E:EA:FB:DB:5D:D6:15:A7:A3:70:40:15:70:8A:C6:BF:2B:FD:F4:80:09:F6:7B:E0:2C:AE"
+      ]
     }
   }
 ]
