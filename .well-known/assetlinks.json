@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "USER_PACKAGE_NAME",
+      "sha256_cert_fingerprints": ["USER_SHA256"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ADMIN_PACKAGE_NAME",
+      "sha256_cert_fingerprints": ["ADMIN_SHA256"]
+    }
+  }
+]
